@@ -1,4 +1,4 @@
-![Turquoise and violet light paths branching and rejoining across a dark background](assets/banner.png)
+![Five liquid glass forms with glowing cores linked by waves of turquoise, blue and violet light](assets/banner.png)
 
 # Alexander Bryksin
 
