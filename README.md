@@ -1,16 +1,36 @@
-![](https://github.com/halfrost/halfrost/blob/master/icons/header_.png)
+![Turquoise and violet light paths branching and rejoining across a dark background](assets/banner.png)
 
-# Hi 👋
+# Alexander Bryksin
 
-I'm Alexander Bryksin, Senior Software Engineer focusing on Golang, Java, Kotlin and K8S. <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> 🚀
-<br />
+**Senior Software Engineer · Distributed Systems & Backend Architecture**
 
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-blue?style=plastic&logo=Twitter&logoColor=white&link=https://twitter.com/AleksK1NG)](https://twitter.com/AleksK1NG)
-[![Linkedin Badge](https://img.shields.io/badge/-Linkedin-blue?style=plastic&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/alexander-bryksin)](https://www.linkedin.com/in/alexander-bryksin)
-[![Linkedin Badge](https://img.shields.io/badge/-Telegram-blue?style=plastic&logo=telegram&logoColor=white&link=https://t.me/AlexanderBryksin)](https://t.me/AlexanderBryksin)
+I build backend services in Rust, Go, Kotlin and Java. I’m particularly interested in what happens when a payment succeeds but the response gets lost, a message arrives twice, or a service restarts halfway through a transaction.
 
+My open-source projects explore these problems through working examples of Clean Architecture, domain-driven design and event-driven systems.
 
-- 🔭 I’m currently working in [Luxoft](https://www.luxoft.com/)
-- 📫 How to reach me: alexander.bryksin@yandex.ru
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/alexander-bryksin/)
+[![Telegram](assets/telegram.svg)](https://t.me/AlexanderBryksin)
+[![X](assets/x.svg)](https://x.com/AleksK1NG)
+[![Email](assets/email.svg)](mailto:alexander.bryksin@yandex.ru)
 
+## Engineering interests
 
+- Designing distributed systems that recover from partial failures
+- Measuring latency and throughput under load
+- Tracing requests across cloud-native services
+
+## Selected projects
+
+- **[Clean Architecture & CQRS in Rust](https://github.com/AleksK1NG/Rust_Clean_Architecture_CQRS)** — Follow an order from checkout to payment recovery when the billing service stops responding.
+- **[Event Sourcing & CQRS in Go](https://github.com/AleksK1NG/Go-EventSourcing-CQRS)** — See how a gRPC service uses EventStoreDB to store events and builds read models in MongoDB and Elasticsearch.
+- **[Transactional Outbox in Kotlin](https://github.com/AleksK1NG/Transactional_Outbox_with_Spring_and_Kotlin)** — Walk through a Spring implementation that saves business changes and outgoing messages in one database transaction.
+
+## Technology stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | Rust, Go, Kotlin, Java |
+| Databases & search | PostgreSQL, Redis, MongoDB, Elasticsearch |
+| Messaging | Kafka, RabbitMQ, NATS |
+| Infrastructure | Kubernetes, Docker, Helm |
+| Observability | OpenTelemetry, Prometheus, Grafana |
